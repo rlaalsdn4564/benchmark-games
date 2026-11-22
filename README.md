@@ -1,5 +1,11 @@
 # Benchmark Games — 방과후 오락실
 
+<!-- LIVE-LINK:START -->
+<p align="center">
+  <a href="https://minwoo19930301.github.io/benchmark-games/"><img alt="바로 가기: minwoo19930301.github.io/benchmark-games" src="https://img.shields.io/badge/%E2%96%B6%20%EB%B0%94%EB%A1%9C%20%EA%B0%80%EA%B8%B0-minwoo19930301.github.io%2Fbenchmark--games-ff5a5f?style=for-the-badge"></a>
+</p>
+<!-- LIVE-LINK:END -->
+
 <!-- PROJECT-PRESENTATION:START -->
 <a href="https://minwoo19930301.github.io/benchmark-games/"><img src="public/previews/smash.png" alt="Benchmark Games — 방과후 오락실" width="960"></a>
 
